@@ -1,46 +1,56 @@
-# Getting Started with Create React App
+# Component Screenshots
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+This project includes the following components. Screenshots show each component in at least 2 states.
 
-## Available Scripts
+## Input Component
 
-In the project directory, you can run:
+- Types: `text`, `password`, `number`
+- Password visibility toggle (eye icon)
+- Clearable input (✖ button)
 
-### `npm start`
+**Screenshots**
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+- Text Input
+  ![Text Input](screenshots/input-text.png)
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+- Text Clear Input
+  ![Text Input](screenshots/input-clear-text.png)
 
-### `npm test`
+- Password (Hide) Input
+  ![Password Input](screenshots/input-password-hide.png)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+- Password (Show) Input
+  ![Password Input](screenshots/input-password-show.png)
 
-### `npm run build`
+- Number Input
+  ![Number Input](screenshots/input-number.png)
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## Sidebar Menu
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- Slides in from the right
+- Nested items (accordion/expandable)
+- Closes when background is clicked
 
-### `npm run eject`
+**Screenshots**
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+- Sidebar Open
+  ![Sidebar Open](screenshots/sidebar-menu.png)
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
+## Toast
 
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
+- Bottom-right notifications
+- Auto-dismiss after a set duration
+- Fade/slide transitions
+- Optional manual close button
 
-## Learn More
+**Screenshots**
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+- Success Toast
+  ![Success Toast](screenshots/toast-success.png)
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+- Error Toast
+  ![Error Toast](screenshots/toast-error.png)
